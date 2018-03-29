@@ -10,9 +10,11 @@
 <!-- /TOC -->
 
 # 1. 질문
-1. [배열 setState할 때 newState 변수 사용하는 이유](#배열-setstate할-때-newstate-변수-사용하는-이유)
-1. [React Private Method](#react-private-method)
-1. [Class Variable Scope차이](#class-variable-scope차이)
+- [1.1. 배열 setState할 때 newState 변수 사용하는 이유](#11-배열-setstate할-때-newstate-변수-사용하는-이유)
+  - [1.1.1. constructor에서 class 멤버변수 사용](#111-constructor에서-class-멤버변수-사용)
+  - [1.1.2. method에서 변수 사용](#112-method에서-변수-사용)
+- [1.2. React Private Method](#12-react-private-method)
+- [1.3. Class Local Variable](#13-class-local-variable)
 
 ## 1.1. 배열 setState할 때 newState 변수 사용하는 이유
 **결론부터 말씀 드리면 아래 결과는 같습니다.**
